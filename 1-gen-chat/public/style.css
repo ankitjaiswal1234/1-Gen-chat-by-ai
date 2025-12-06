@@ -1,0 +1,9 @@
+body{font-family:system-ui,Segoe UI,Arial;padding:18px;max-width:900px;margin:auto}
+h1{text-align:center}
+#videos{display:flex;gap:10px;justify-content:center;margin-top:12px}
+video{width:360px;height:240px;background:#000;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+#controls{display:flex;gap:10px;justify-content:center;margin-top:8px}
+#status{text-align:center;margin-top:10px;color:#333}
+button{padding:8px 14px;border-radius:6px;border:1px solid #ccc;background:#fff}
+#auth{display:flex;gap:12px;justify-content:center;margin-bottom:6px}
+input{padding:6px;border-radius:6px;border:1px solid #ccc}

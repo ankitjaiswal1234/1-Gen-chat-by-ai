@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  node_app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - SESSION_SECRET=replace-me-with-secure
+    depends_on: []
+  nginx:
+    image: nginx:stable-alpine
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - "80:80"
+    depends_on:
+      - node_app
